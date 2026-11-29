@@ -30,7 +30,6 @@
   <img src="https://img.shields.io/badge/SwiftUI-5D51B8?style=for-the-badge&logo=swift&logoColor=white" alt="SwiftUI"/>
   <img src="https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Shell"/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
 </p>
 
@@ -51,10 +50,6 @@
   <a href="https://github.com/zxfccmm4">
     <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zxfccmm4&layout=compact&theme=transparent&hide_border=true" width="41%" alt="Top Languages"/>
   </a>
-</p>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/zxfccmm4" alt="contributions" width="100%"/>
 </p>
 
 ---
