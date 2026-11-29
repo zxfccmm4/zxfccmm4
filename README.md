@@ -6,35 +6,32 @@
 
 <p align="center">
   <b>Native iOS &amp; macOS apps · AI-powered developer tooling</b>
-  <br/><br/>
-  <a href="https://github.com/zxfccmm4"><img src="https://img.shields.io/github/followers/zxfccmm4?style=flat-square&logo=github&label=Followers&labelColor=333333&color=blue" alt="Followers"/></a>
-  <a href="https://github.com/zxfccmm4"><img src="https://visitor-badge.laobi.icu/badge?page_id=zxfccmm4" alt="Visitors"/></a>
-  <a href="https://twitter.com/st7evechou"><img src="https://img.shields.io/badge/Twitter-000000?style=flat-square&logo=x&logoColor=white" alt="Twitter"/></a>
-  <a href="https://ssurge.me"><img src="https://img.shields.io/badge/Website-2563EB?style=flat-square&logo=google-chrome&logoColor=white" alt="Website"/></a>
+  <br/>
+  <sub>把想法做成真东西：装一次就稳定的 AI 工具链，数据不出手机的 Apple 应用</sub>
 </p>
 
-<div align="center">
+<p align="center">
+  <a href="https://github.com/zxfccmm4"><img src="https://img.shields.io/github/followers/zxfccmm4?style=flat-square&logo=github&label=Followers&labelColor=333333&color=blue" alt="Followers"/></a>
+  <a href="https://github.com/zxfccmm4"><img src="https://visitor-badge.laobi.icu/badge?page_id=zxfccmm4" alt="Visitors"/></a>
+</p>
 
-- 📱 **Apple apps**: SwiftUI + Liquid Glass — SSH client `tamio`, Magpie control center `magpie-remote`, on-device privacy redaction `QuickCover`
-- 🔭 **AI tooling**: one-shot installers & configs for Pi / OmO / OMP / Claude Code / Codex / Grok Build / OpenCode
-- 🧠 **Knowledge**: Obsidian + OpenCode local knowledge base — 300+ stars
-- ⚙️ **Philosophy**: reproducible, boring-reliable tooling — ideas turned into real things
-
-</div>
+<p align="center">
+  📱 <b>Apple apps</b> — SwiftUI + Liquid Glass, on-device first<br/>
+  🧩 <b>AI tooling</b> — one command installs &amp; configures 7 CLI agents<br/>
+  🧠 <b>Knowledge</b> — local-first Obsidian + OpenCode system
+</p>
 
 ---
 
-## 🧰 Tech Stack
+<h2 align="center">🧰 Tech Stack</h2>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift"/>
   <img src="https://img.shields.io/badge/SwiftUI-5D51B8?style=for-the-badge&logo=swift&logoColor=white" alt="SwiftUI"/>
   <img src="https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Shell"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
 </p>
 
 <p align="center">
@@ -45,7 +42,7 @@
 
 ---
 
-## 📊 GitHub Stats
+<h2 align="center">📊 GitHub Stats</h2>
 
 <p align="center">
   <a href="https://github.com/zxfccmm4">
@@ -62,9 +59,9 @@
 
 ---
 
-## 🚀 Featured Projects
+<h2 align="center">🚀 Featured Projects</h2>
 
-### ⭐ Most Starred
+<h3 align="center">⭐ Most Starred</h3>
 
 <table align="center">
   <tr>
@@ -93,7 +90,7 @@
   </tr>
 </table>
 
-### ⚡ Latest Work
+<h3 align="center">⚡ Latest Work</h3>
 
 <table align="center">
   <tr>
@@ -116,33 +113,28 @@
       <sub>7 AI CLI agents in one command</sub>
     </td>
     <td align="center" width="33%">
-      <a href="https://github.com/zxfccmm4/omo-setup">⚡ <b>omo-setup</b></a><br/>
+      <a href="https://github.com/zxfccmm4/omo-setup">🛠️ <b>omo-setup</b></a><br/>
       <sub>One-shot OmO installer &amp; config</sub>
     </td>
     <td align="center" width="33%">
       <a href="https://github.com/zxfccmm4/Alma-AI-PopClip-plugin">✨ <b>Alma PopClip</b></a><br/>
-      <sub>AI actions from PopClip</sub>
+      <sub>Selected text → one-click AI</sub>
     </td>
   </tr>
 </table>
 
 ---
 
-## 🤝🏻 Let's Connect
+<h2 align="center">🤝🏻 Let's Connect</h2>
 
 <p align="center">
   <a href="https://twitter.com/st7evechou"><img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white" alt="Twitter"/></a>
   <a href="https://www.instagram.com/zhou.steveee/"><img src="https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
   <a href="mailto:zxfccmm@gmail.com"><img src="https://img.shields.io/badge/Email-FFA500?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
-  <a href="https://ssurge.me"><img src="https://img.shields.io/badge/Website-2563EB?style=for-the-badge&logo=internet-explorer&logoColor=white" alt="Website"/></a>
+  <a href="https://ssurge.me"><img src="https://img.shields.io/badge/Website-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website"/></a>
 </p>
 
 ---
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Maintained-Yes-success?style=flat-square" alt="Maintained"/>
-  <img src="https://img.shields.io/badge/Open%20Source-Yes-success?style=flat-square" alt="Open Source"/>
-</p>
 
 <p align="center">
   ⭐️ If you like my work, consider giving it a star!
