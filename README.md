@@ -5,7 +5,7 @@
 <h1 align="center">Steve 👋</h1>
 
 <p align="center">
-  <b>Building AI-powered developer tools · Crafting elegant iOS apps</b>
+  <b>Native iOS &amp; macOS apps · AI-powered developer tooling</b>
   <br/><br/>
   <a href="https://github.com/zxfccmm4"><img src="https://img.shields.io/github/followers/zxfccmm4?style=flat-square&logo=github&label=Followers&labelColor=333333&color=blue" alt="Followers"/></a>
   <a href="https://github.com/zxfccmm4"><img src="https://visitor-badge.laobi.icu/badge?page_id=zxfccmm4" alt="Visitors"/></a>
@@ -15,10 +15,10 @@
 
 <div align="center">
 
-- 🔭 **AI tooling**: one-shot installers & configs for Claude Code, Codex, OpenCode, Grok Build, OmO
+- 📱 **Apple apps**: SwiftUI + Liquid Glass — SSH client `tamio`, Magpie control center `magpie-remote`, on-device privacy redaction `QuickCover`
+- 🔭 **AI tooling**: one-shot installers & configs for Pi / OmO / OMP / Claude Code / Codex / Grok Build / OpenCode
+- 🧠 **Knowledge**: Obsidian + OpenCode local knowledge base — 300+ stars
 - ⚙️ **Philosophy**: reproducible, boring-reliable tooling — ideas turned into real things
-- 📱 **iOS craft**: SwiftUI apps for automation, productivity & media
-- 🌱 **Now**: shipping `ai-cli-setup` & `agentdeck`
 
 </div>
 
@@ -32,6 +32,7 @@
   <img src="https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Shell"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
 </p>
@@ -73,20 +74,20 @@
       </a>
     </td>
     <td align="center" width="50%">
-      <a href="https://github.com/zxfccmm4/GrokBuild">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=zxfccmm4&repo=GrokBuild&theme=transparent&hide_border=true" width="100%" alt="GrokBuild"/>
+      <a href="https://github.com/zxfccmm4/tamio">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=zxfccmm4&repo=tamio&theme=transparent&hide_border=true" width="100%" alt="tamio"/>
       </a>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <a href="https://github.com/zxfccmm4/omo-setup">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=zxfccmm4&repo=omo-setup&theme=transparent&hide_border=true" width="100%" alt="omo-setup"/>
+      <a href="https://github.com/zxfccmm4/magpie-remote">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=zxfccmm4&repo=magpie-remote&theme=transparent&hide_border=true" width="100%" alt="magpie-remote"/>
       </a>
     </td>
     <td align="center" width="50%">
-      <a href="https://github.com/zxfccmm4/ai-cli-setup">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=zxfccmm4&repo=ai-cli-setup&theme=transparent&hide_border=true" width="100%" alt="ai-cli-setup"/>
+      <a href="https://github.com/zxfccmm4/GrokBuild">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=zxfccmm4&repo=GrokBuild&theme=transparent&hide_border=true" width="100%" alt="GrokBuild"/>
       </a>
     </td>
   </tr>
@@ -97,30 +98,30 @@
 <table align="center">
   <tr>
     <td align="center" width="33%">
-      <a href="https://github.com/zxfccmm4/agentdeck">🖥️ <b>AgentDeck</b></a><br/>
-      <sub>Android as agent monitoring & approve screen</sub>
+      <a href="https://github.com/zxfccmm4/QuickCover">🛡️ <b>QuickCover</b></a><br/>
+      <sub>On-device privacy redaction, iOS 26</sub>
     </td>
     <td align="center" width="33%">
-      <a href="https://github.com/zxfccmm4/pi-setup">⚡ <b>pi-setup</b></a><br/>
-      <sub>One-shot Pi agent install & config</sub>
+      <a href="https://github.com/zxfccmm4/SteveCFDNS">🌐 <b>SteveCFDNS</b></a><br/>
+      <sub>Cloudflare console on iPhone</sub>
     </td>
     <td align="center" width="33%">
-      <a href="https://github.com/zxfccmm4/ghostty-catppuccin-setup">🎨 <b>Ghostty Setup</b></a><br/>
-      <sub>Terminal aesthetic preset</sub>
+      <a href="https://github.com/zxfccmm4/StevePinyin">⌨️ <b>StevePinyin</b></a><br/>
+      <sub>Contacts pinyin &amp; avatar toolkit</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="33%">
-      <a href="https://github.com/zxfccmm4/claude-code-linux-installer">🐧 <b>Claude Installer</b></a><br/>
-      <sub>Claude Code Linux one-click</sub>
+      <a href="https://github.com/zxfccmm4/ai-cli-setup">🧩 <b>ai-cli-setup</b></a><br/>
+      <sub>7 AI CLI agents in one command</sub>
     </td>
     <td align="center" width="33%">
-      <a href="https://github.com/zxfccmm4/StevePinyinAvatar">⌨️ <b>StevePinyinAvatar</b></a><br/>
-      <sub>Pinyin avatar generator</sub>
+      <a href="https://github.com/zxfccmm4/omo-setup">⚡ <b>omo-setup</b></a><br/>
+      <sub>One-shot OmO installer &amp; config</sub>
     </td>
     <td align="center" width="33%">
-      <a href="https://github.com/zxfccmm4/WeChat-MultiOpen">💬 <b>WeChat MultiOpen</b></a><br/>
-      <sub>WeChat multiple instances</sub>
+      <a href="https://github.com/zxfccmm4/Alma-AI-PopClip-plugin">✨ <b>Alma PopClip</b></a><br/>
+      <sub>AI actions from PopClip</sub>
     </td>
   </tr>
 </table>
