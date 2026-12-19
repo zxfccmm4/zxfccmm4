@@ -1,9 +1,9 @@
 <h1 align="center">Hi, I'm Steve 👋</h1>
 
 <p align="center">
-  <b>Native Apple Apps · AI-Powered Developer Tooling</b>
+  <b>Native Apple Apps · AI Tooling · Rust Desktop Utilities</b>
   <br/>
-  <sub>把想法做成真东西：数据不出手机的 Apple 原生应用，装一次就稳定的 AI 工具链</sub>
+  <sub>把想法做成真东西：数据不出手机的 Apple 原生应用，装一次就稳定的 AI 工具链，以及 Rust 写就的桌面小工具</sub>
 </p>
 
 <p align="center">
@@ -15,6 +15,7 @@
 <p align="center">
   🍎 <b>Apple Apps</b> — SwiftUI + Liquid Glass, on-device first<br/>
   🤖 <b>AI Tooling</b> — one-command CLI agent setups &amp; remote control<br/>
+  🦀 <b>Desktop Tools</b> — Rust + Tauri native utilities<br/>
   🧠 <b>Knowledge</b> — local-first Obsidian + OpenCode workflow
 </p>
 
@@ -29,6 +30,17 @@
 | [**QuickCover (秒遮)**](https://github.com/zxfccmm4/QuickCover) | 100% offline iOS 26+ privacy redaction with Liquid Glass UI, Apple Intelligence semantic scan & Magic Erase | ![Stars](https://img.shields.io/github/stars/zxfccmm4/QuickCover?style=flat-square&label=&color=d97706) |
 | [**StevePinyin**](https://github.com/zxfccmm4/StevePinyin) | iOS Contacts pinyin, T9 dial index, duplicate detection & batch avatar toolkit (SwiftUI) | ![Stars](https://img.shields.io/github/stars/zxfccmm4/StevePinyin?style=flat-square&label=&color=d97706) |
 | [**SteveCFDNS**](https://github.com/zxfccmm4/SteveCFDNS) | Native iOS/iPadOS Cloudflare console — DNS, SSL/TLS, rules, traffic analytics, widgets & Apple Intelligence | ![Stars](https://img.shields.io/github/stars/zxfccmm4/SteveCFDNS?style=flat-square&label=&color=d97706) |
+| [**TailMesh**](https://github.com/zxfccmm4/TailMesh) | Native iOS/iPadOS/macOS Headscale control plane — live route topology, ACL editor, Keychain vault, widgets & AI assistant (Swift 6) | ![Stars](https://img.shields.io/github/stars/zxfccmm4/TailMesh?style=flat-square&label=&color=d97706) |
+| [**AssistantKit**](https://github.com/zxfccmm4/AssistantKit) | Standalone Swift 6 AI assistant engine & drop-in SwiftUI workspace for macOS 14+, iOS/iPadOS 17+ | ![Stars](https://img.shields.io/github/stars/zxfccmm4/AssistantKit?style=flat-square&label=&color=d97706) |
+
+---
+
+## 🦀 Desktop & Hardware Tools
+
+| Project | Description | Stars |
+| :--- | :--- | :---: |
+| [**AntigravityManager**](https://github.com/zxfccmm4/AntigravityManager) | Rust + Tauri v2 multi-account quota cockpit for Antigravity — Keychain hot-switcher, `agm` CLI & local telemetry hub | ![Stars](https://img.shields.io/github/stars/zxfccmm4/AntigravityManager?style=flat-square&label=&color=d97706) |
+| [**CoilDesk (proxmark3-studio)**](https://github.com/zxfccmm4/proxmark3-studio) | Cross-platform pure-Rust desktop GUI for Proxmark3 Easy — native USB protocol, antenna tuning, EM410x/T5577 & MIFARE Classic tools | ![Stars](https://img.shields.io/github/stars/zxfccmm4/proxmark3-studio?style=flat-square&label=&color=d97706) |
 
 ---
 
@@ -55,10 +67,12 @@
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
   <img src="https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Shell"/>
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust"/>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Xcode-147EFB?style=flat-square&logo=xcode&logoColor=white" alt="Xcode"/>
+  <img src="https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white" alt="Tauri"/>
   <img src="https://img.shields.io/badge/Obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white" alt="Obsidian"/>
   <img src="https://img.shields.io/badge/Git-24292f?style=flat-square&logo=git&logoColor=white" alt="Git"/>
 </p>
