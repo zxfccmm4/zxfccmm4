@@ -12,12 +12,15 @@
   <a href="https://github.com/zxfccmm4"><img src="https://visitor-badge.laobi.icu/badge?page_id=zxfccmm4" alt="Visitors"/></a>
 </p>
 
-<p align="center">
-  🍎 <b>Apple Apps</b> — SwiftUI + Liquid Glass, on-device first<br/>
-  🤖 <b>AI Tooling</b> — one-command CLI agent setups &amp; remote control<br/>
-  🦀 <b>Desktop Tools</b> — Rust + Tauri native utilities<br/>
-  🧠 <b>Knowledge</b> — local-first Obsidian + OpenCode workflow
-</p>
+---
+
+## 👋 About
+
+- 🍎 **Apple 原生应用** — SwiftUI + Swift 6 + Liquid Glass，本地优先、数据不出设备
+- 🤖 **AI 工具链** — 一键配置 CLI agent、多端远程控制、用量与配额管理
+- 🦀 **桌面与硬件工具** — Rust + Tauri 跨平台原生应用
+- 🧠 **知识管理** — Obsidian + OpenCode 本地优先工作流
+- ⭐ 所有项目开源，欢迎 Star、Issue 和 PR
 
 ---
 
@@ -25,13 +28,28 @@
 
 | Project | Description | Stars |
 | :--- | :--- | :---: |
-| [**tamio**](https://github.com/zxfccmm4/tamio) | Native iOS/iPadOS & macOS SSH client with Ghostty terminal, live telemetry, SFTP, iCloud sync & AI Fleet Assistant | ![Stars](https://img.shields.io/github/stars/zxfccmm4/tamio?style=flat-square&label=&color=d97706) |
 | [**magpie-remote**](https://github.com/zxfccmm4/magpie-remote) | Native iOS/iPadOS control center for `yetone/magpie` — providers, routing, usage, sessions & plugins, zero deps | ![Stars](https://img.shields.io/github/stars/zxfccmm4/magpie-remote?style=flat-square&label=&color=d97706) |
+| [**tamio**](https://github.com/zxfccmm4/tamio) | Native iOS/iPadOS & macOS SSH client with Ghostty terminal, live telemetry, SFTP, iCloud sync & AI Fleet Assistant | ![Stars](https://img.shields.io/github/stars/zxfccmm4/tamio?style=flat-square&label=&color=d97706) |
 | [**QuickCover (秒遮)**](https://github.com/zxfccmm4/QuickCover) | 100% offline iOS 26+ privacy redaction with Liquid Glass UI, Apple Intelligence semantic scan & Magic Erase | ![Stars](https://img.shields.io/github/stars/zxfccmm4/QuickCover?style=flat-square&label=&color=d97706) |
 | [**StevePinyin**](https://github.com/zxfccmm4/StevePinyin) | iOS Contacts pinyin, T9 dial index, duplicate detection & batch avatar toolkit (SwiftUI) | ![Stars](https://img.shields.io/github/stars/zxfccmm4/StevePinyin?style=flat-square&label=&color=d97706) |
 | [**SteveCFDNS**](https://github.com/zxfccmm4/SteveCFDNS) | Native iOS/iPadOS Cloudflare console — DNS, SSL/TLS, rules, traffic analytics, widgets & Apple Intelligence | ![Stars](https://img.shields.io/github/stars/zxfccmm4/SteveCFDNS?style=flat-square&label=&color=d97706) |
 | [**TailMesh**](https://github.com/zxfccmm4/TailMesh) | Native iOS/iPadOS/macOS Headscale control plane — live route topology, ACL editor, Keychain vault, widgets & AI assistant (Swift 6) | ![Stars](https://img.shields.io/github/stars/zxfccmm4/TailMesh?style=flat-square&label=&color=d97706) |
 | [**AssistantKit**](https://github.com/zxfccmm4/AssistantKit) | Standalone Swift 6 AI assistant engine & drop-in SwiftUI workspace for macOS 14+, iOS/iPadOS 17+ | ![Stars](https://img.shields.io/github/stars/zxfccmm4/AssistantKit?style=flat-square&label=&color=d97706) |
+
+---
+
+## 🤖 AI Tooling & Knowledge
+
+| Project | Description | Stars |
+| :--- | :--- | :---: |
+| [**Obsidian-OpenCode-Knowledge**](https://github.com/zxfccmm4/Obsidian-OpenCode-Knowledge) | 🧠 Local-first AI knowledge base template powered by Obsidian + OpenCode | ![Stars](https://img.shields.io/github/stars/zxfccmm4/Obsidian-OpenCode-Knowledge?style=flat-square&label=&color=0969da) |
+| [**ai-cli-setup**](https://github.com/zxfccmm4/ai-cli-setup) | One command to install & configure 7 AI CLI agents (Pi / OmO / OMP / Claude Code / Codex / Grok Build / OpenCode) | ![Stars](https://img.shields.io/github/stars/zxfccmm4/ai-cli-setup?style=flat-square&label=&color=0969da) |
+| [**GrokBuild**](https://github.com/zxfccmm4/GrokBuild) | Interactive installer & config templates for Grok Build | ![Stars](https://img.shields.io/github/stars/zxfccmm4/GrokBuild?style=flat-square&label=&color=0969da) |
+| [**omo-setup**](https://github.com/zxfccmm4/omo-setup) | Cross-platform one-shot installer & configurator for OmO | ![Stars](https://img.shields.io/github/stars/zxfccmm4/omo-setup?style=flat-square&label=&color=0969da) |
+| [**Alma-AI-PopClip-plugin**](https://github.com/zxfccmm4/Alma-AI-PopClip-plugin) | Selected text to one-click AI actions via PopClip on macOS | ![Stars](https://img.shields.io/github/stars/zxfccmm4/Alma-AI-PopClip-plugin?style=flat-square&label=&color=0969da) |
+| [**OpenCodeWeChat**](https://github.com/zxfccmm4/OpenCodeWeChat) | Control local OpenCode & OmO plugins from WeChat via ClawBot | ![Stars](https://img.shields.io/github/stars/zxfccmm4/OpenCodeWeChat?style=flat-square&label=&color=0969da) |
+| [**agentdeck**](https://github.com/zxfccmm4/agentdeck) | Turn an Android phone/tablet into a live desktop monitor & remote approval deck for AI coding agents | ![Stars](https://img.shields.io/github/stars/zxfccmm4/agentdeck?style=flat-square&label=&color=0969da) |
+| [**stevefans-bar**](https://github.com/zxfccmm4/stevefans-bar) | Pixel-art Metrix.Bar dashboard for X follower counts with 5×7 dot-matrix readout & 7-day trend | ![Stars](https://img.shields.io/github/stars/zxfccmm4/stevefans-bar?style=flat-square&label=&color=0969da) |
 
 ---
 
@@ -44,22 +62,7 @@
 
 ---
 
-## 🤖 AI Tooling & Knowledge
-
-| Project | Description | Stars |
-| :--- | :--- | :---: |
-| [**Obsidian-OpenCode-Knowledge**](https://github.com/zxfccmm4/Obsidian-OpenCode-Knowledge) | 🧠 Local-first AI knowledge base template powered by Obsidian + OpenCode | ![Stars](https://img.shields.io/github/stars/zxfccmm4/Obsidian-OpenCode-Knowledge?style=flat-square&label=&color=0969da) |
-| [**GrokBuild**](https://github.com/zxfccmm4/GrokBuild) | Interactive installer & config templates for Grok Build | ![Stars](https://img.shields.io/github/stars/zxfccmm4/GrokBuild?style=flat-square&label=&color=0969da) |
-| [**Alma-AI-PopClip-plugin**](https://github.com/zxfccmm4/Alma-AI-PopClip-plugin) | Selected text to one-click AI actions via PopClip on macOS | ![Stars](https://img.shields.io/github/stars/zxfccmm4/Alma-AI-PopClip-plugin?style=flat-square&label=&color=0969da) |
-| [**omo-setup**](https://github.com/zxfccmm4/omo-setup) | Cross-platform one-shot installer & configurator for OmO | ![Stars](https://img.shields.io/github/stars/zxfccmm4/omo-setup?style=flat-square&label=&color=0969da) |
-| [**ai-cli-setup**](https://github.com/zxfccmm4/ai-cli-setup) | One command to install & configure 7 AI CLI agents (Pi / OmO / OMP / Claude Code / Codex / Grok Build / OpenCode) | ![Stars](https://img.shields.io/github/stars/zxfccmm4/ai-cli-setup?style=flat-square&label=&color=0969da) |
-| [**OpenCodeWeChat**](https://github.com/zxfccmm4/OpenCodeWeChat) | Control local OpenCode & OmO plugins from WeChat via ClawBot | ![Stars](https://img.shields.io/github/stars/zxfccmm4/OpenCodeWeChat?style=flat-square&label=&color=0969da) |
-| [**agentdeck**](https://github.com/zxfccmm4/agentdeck) | Turn an Android phone/tablet into a live desktop monitor & remote approval deck for AI coding agents | ![Stars](https://img.shields.io/github/stars/zxfccmm4/agentdeck?style=flat-square&label=&color=0969da) |
-| [**stevefans-bar**](https://github.com/zxfccmm4/stevefans-bar) | Pixel-art Metrix.Bar dashboard for X follower counts with 5×7 dot-matrix readout & 7-day trend | ![Stars](https://img.shields.io/github/stars/zxfccmm4/stevefans-bar?style=flat-square&label=&color=0969da) |
-
----
-
-<h2 align="center">🧰 Tech Stack</h2>
+## 🧰 Tech Stack
 
 <p align="center">
   <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift"/>
@@ -79,7 +82,7 @@
 
 ---
 
-<h2 align="center">📊 GitHub Stats</h2>
+## 📊 GitHub Stats
 
 <p align="center">
   <a href="https://github.com/zxfccmm4">
@@ -92,7 +95,7 @@
 
 ---
 
-<h2 align="center">🤝 Let's Connect</h2>
+## 🤝 Let's Connect
 
 <p align="center">
   <a href="https://x.com/st7evechou"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
