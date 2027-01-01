@@ -1,29 +1,116 @@
-### Hi, I'm Steve Zhou 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img src="./assets/hero-light.svg" width="100%" alt="Hi, I'm Steve Zhou" />
+</picture>
 
-做原生 Apple 应用（SwiftUI / Swift 6）和 AI 工具链，也写一些 Rust 桌面与硬件小工具。
+<p align="center">
+  <sub>
+    喜欢本地优先、少依赖、装一次就能稳定使用的东西。所有项目开源，欢迎 Issue 和 PR。<br/>
+    <a href="https://github.com/zxfccmm4?tab=repositories">全部仓库</a> · <a href="https://x.com/st7evechou">X</a> · <a href="https://www.instagram.com/zhou.steveee/">Instagram</a> · <a href="mailto:zxfccmm@gmail.com">Email</a>
+  </sub>
+</p>
 
-喜欢本地优先、少依赖、装一次就能稳定使用的东西。所有项目开源，欢迎 Issue 和 PR。
+#### 精选项目
 
-[全部仓库](https://github.com/zxfccmm4?tab=repositories) · [X](https://x.com/st7evechou) · [Instagram](https://www.instagram.com/zhou.steveee/) · [Email](mailto:zxfccmm@gmail.com)
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <br/>
+      <a href="https://github.com/zxfccmm4/Obsidian-OpenCode-Knowledge"><img src="./assets/icons/obsidian.png" width="64" alt="Obsidian-OpenCode-Knowledge" /></a>
+      <br/>
+      <a href="https://github.com/zxfccmm4/Obsidian-OpenCode-Knowledge"><b>Obsidian-OpenCode-Knowledge</b></a>
+      <br/>
+      <sub>面向非技术用户的本地 AI 知识库模板<br/>支持 OpenCode / Claude Code / Codex</sub>
+      <br/>
+      <sub><a href="https://github.com/zxfccmm4/Obsidian-OpenCode-Knowledge/blob/main/GUIDE_FOR_AI.md">部署指南</a> &nbsp;·&nbsp; <a href="https://github.com/zxfccmm4/Obsidian-OpenCode-Knowledge">仓库主页</a></sub>
+      <br/><br/>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <br/>
+      <a href="https://github.com/zxfccmm4/magpie-remote"><img src="./assets/icons/magpie.png" width="64" alt="magpie-remote" /></a>
+      <br/>
+      <a href="https://github.com/zxfccmm4/magpie-remote"><b>magpie-remote</b></a>
+      <br/>
+      <sub>magpie 网关的原生 iOS / iPadOS 控制中心<br/>管理路由、配额、会话与插件</sub>
+      <br/>
+      <sub><a href="https://github.com/zxfccmm4/magpie-remote/releases/latest">下载 IPA / 源</a> &nbsp;·&nbsp; <a href="https://github.com/zxfccmm4/magpie-remote">仓库主页</a></sub>
+      <br/><br/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <br/>
+      <a href="https://github.com/zxfccmm4/tamio"><img src="./assets/icons/tamio.png" width="64" alt="tamio" /></a>
+      <br/>
+      <a href="https://github.com/zxfccmm4/tamio"><b>tamio</b></a>
+      <br/>
+      <sub>原生 SSH 客户端（iOS / iPadOS / macOS）<br/>Ghostty 终端 · SFTP · iCloud 同步</sub>
+      <br/>
+      <sub><a href="https://github.com/zxfccmm4/tamio/releases/latest">下载安装包</a> &nbsp;·&nbsp; <a href="https://github.com/zxfccmm4/tamio">仓库主页</a></sub>
+      <br/><br/>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <br/>
+      <a href="https://github.com/zxfccmm4/CardAtlas"><img src="./assets/icons/cardatlas.png" width="64" alt="CardAtlas" /></a>
+      <br/>
+      <a href="https://github.com/zxfccmm4/CardAtlas"><b>CardAtlas</b></a>
+      <br/>
+      <sub>13,194+ 款 Apple Wallet 卡面图鉴<br/>支持光效预览与 Wallet 换肤</sub>
+      <br/>
+      <sub><a href="https://github.com/zxfccmm4/CardAtlas/releases/latest">下载 IPA</a> &nbsp;·&nbsp; <a href="https://github.com/zxfccmm4/CardAtlas">仓库主页</a></sub>
+      <br/><br/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <br/>
+      <a href="https://github.com/zxfccmm4/QuickCover"><img src="./assets/icons/quickcover.png" width="64" alt="QuickCover · 秒遮" /></a>
+      <br/>
+      <a href="https://github.com/zxfccmm4/QuickCover"><b>QuickCover · 秒遮</b></a>
+      <br/>
+      <sub>100% 端侧离线隐私打码工具<br/>自动识别人脸、号码与敏感语义</sub>
+      <br/>
+      <sub><a href="https://github.com/zxfccmm4/QuickCover/releases/latest">下载最新版</a> &nbsp;·&nbsp; <a href="https://github.com/zxfccmm4/QuickCover">仓库主页</a></sub>
+      <br/><br/>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <br/>
+      <a href="https://github.com/zxfccmm4/AntigravityManager"><img src="./assets/icons/antigravity.png" width="64" alt="AntigravityManager" /></a>
+      <br/>
+      <a href="https://github.com/zxfccmm4/AntigravityManager"><b>AntigravityManager</b></a>
+      <br/>
+      <sub>Rust + Tauri 多账号配额驾驶舱<br/>Keychain 热切换与跨平台 agm CLI</sub>
+      <br/>
+      <sub><a href="https://github.com/zxfccmm4/AntigravityManager/releases/latest">下载桌面端</a> &nbsp;·&nbsp; <a href="https://github.com/zxfccmm4/AntigravityManager">仓库主页</a></sub>
+      <br/><br/>
+    </td>
+  </tr>
+</table>
 
-#### 主要项目
+#### 更多项目
 
-- **[Obsidian-OpenCode-Knowledge](https://github.com/zxfccmm4/Obsidian-OpenCode-Knowledge)** — 面向非技术用户的本地 AI 知识库模板，支持 OpenCode / Claude Code / Codex 一键部署。
-- **[magpie-remote](https://github.com/zxfccmm4/magpie-remote)** — `yetone/magpie` 的原生 iOS / iPadOS 控制中心：Provider、路由、用量、会话与插件管理。
-- **[tamio](https://github.com/zxfccmm4/tamio)** — 原生 SSH 客户端，集成 Ghostty 终端、实时遥测、SFTP、iCloud 同步与 AI 助手。
-- **[CardAtlas](https://github.com/zxfccmm4/CardAtlas)** — 收录 13,194+ 款设计的 Apple Wallet 卡面图鉴，支持特效预览与 Wallet 换肤。
-- **[QuickCover](https://github.com/zxfccmm4/QuickCover)** — 100% 端侧离线隐私打码工具，自动识别人脸、号码与敏感信息。
-- **[AntigravityManager](https://github.com/zxfccmm4/AntigravityManager)** — Rust + Tauri 多账号配额与热切换工具，附带跨平台 `agm` CLI。
-
-#### 最近在做
-
-- **[MicDock](https://github.com/zxfccmm4/MicDock)** — macOS 菜单栏麦克风切换与实时电平监测（纯 AppKit）。
-- **[ClashZBoard](https://github.com/zxfccmm4/ClashZBoard)** — Clash / Mihomo 与 dae 的原生 iOS 控制面板。
-- **[NearKey](https://github.com/zxfccmm4/NearKey)** — 根据蓝牙距离自动锁定 / 解锁 Mac 的菜单栏工具。
-- **[Haw](https://github.com/zxfccmm4/Haw)** — 支持渐进播放、弹幕、离线下载与投屏的原生 iOS 短剧客户端。
-
-#### 其他小工具
-
-- **Apple 生态**：[StevePinyin](https://github.com/zxfccmm4/StevePinyin)（联系人拼音与头像工具）、[SteveCFDNS](https://github.com/zxfccmm4/SteveCFDNS)（Cloudflare 管理客户端）、[TailMesh](https://github.com/zxfccmm4/TailMesh)（Headscale 控制台）、[AssistantKit](https://github.com/zxfccmm4/AssistantKit)（Swift AI 助手组件库）
-- **AI 工具链**：[ai-cli-setup](https://github.com/zxfccmm4/ai-cli-setup)、[GrokBuild](https://github.com/zxfccmm4/GrokBuild)、[omo-setup](https://github.com/zxfccmm4/omo-setup)、[OpenCodeWeChat](https://github.com/zxfccmm4/OpenCodeWeChat)、[agentdeck](https://github.com/zxfccmm4/agentdeck)、[Alma PopClip 插件](https://github.com/zxfccmm4/Alma-AI-PopClip-plugin)
-- **桌面与硬件**：[CoilDesk (proxmark3-studio)](https://github.com/zxfccmm4/proxmark3-studio)（纯 Rust Proxmark3 桌面工作台）、[stevefans-bar](https://github.com/zxfccmm4/stevefans-bar)（像素风 X 粉丝仪表盘）
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Apple 应用</b>
+      <ul>
+        <li><a href="https://github.com/zxfccmm4/MicDock">MicDock</a> — macOS 菜单栏麦克风切换</li>
+        <li><a href="https://github.com/zxfccmm4/ClashZBoard">ClashZBoard</a> — Clash / Mihomo 原生面板</li>
+        <li><a href="https://github.com/zxfccmm4/NearKey">NearKey</a> — 蓝牙距离自动锁屏工具</li>
+        <li><a href="https://github.com/zxfccmm4/Haw">Haw</a> — 原生 iOS 短剧客户端</li>
+        <li><a href="https://github.com/zxfccmm4/StevePinyin">StevePinyin</a> — 联系人拼音与头像工具箱</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <b>AI 工具链与桌面工具</b>
+      <ul>
+        <li><a href="https://github.com/zxfccmm4/ai-cli-setup">ai-cli-setup</a> — 一键配置 7 个 AI CLI Agent</li>
+        <li><a href="https://github.com/zxfccmm4/GrokBuild">GrokBuild</a> — Grok Build 安装与配置模板</li>
+        <li><a href="https://github.com/zxfccmm4/OpenCodeWeChat">OpenCodeWeChat</a> — 用微信远程指挥 OpenCode</li>
+        <li><a href="https://github.com/zxfccmm4/AssistantKit">AssistantKit</a> — Swift 6 AI 助手组件库</li>
+        <li><a href="https://github.com/zxfccmm4/proxmark3-studio">CoilDesk</a> — 纯 Rust Proxmark3 工作台</li>
+      </ul>
+    </td>
+  </tr>
+</table>
