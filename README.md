@@ -37,7 +37,7 @@
 ## 📮 How to Reach Me
 
 - X / Twitter: [@st7evechou](https://x.com/st7evechou)
-- Instagram: [Profile](https://www.instagram.com/zhou.steveee/)
+- Bluesky: [2020713.xyz](https://bsky.app/profile/2020713.xyz)
 - Email: [Send an email](mailto:zxfccmm@gmail.com)
 
 ## 🤖 Agent Code Navigation
