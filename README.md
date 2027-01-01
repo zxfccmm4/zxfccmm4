@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/zxfccmm4?tab=followers"><img src="https://img.shields.io/github/followers/zxfccmm4?style=flat-square&amp;logo=github&amp;label=Followers&amp;labelColor=0d1117&amp;color=0969da" alt="Followers" /></a>
   <a href="https://github.com/zxfccmm4?tab=repositories"><img src="https://img.shields.io/github/stars/zxfccmm4?affiliations=OWNER&amp;style=flat-square&amp;logo=github&amp;label=Total%20Stars&amp;labelColor=0d1117&amp;color=d97706" alt="Total Stars" /></a>
-  <a href="https://x.com/st7evechou"><img src="https://img.shields.io/badge/Follow_on_X-@st7evechou-000000?style=flat-square&amp;logo=x&amp;labelColor=0d1117" alt="Follow on X" /></a>
+  <a href="https://x.com/st7evechou"><img src="https://img.shields.io/badge/Follow_on_X-000000?style=flat-square&amp;logo=x&amp;logoColor=white" alt="Follow on X" /></a>
 </p>
 
 <p align="center">
