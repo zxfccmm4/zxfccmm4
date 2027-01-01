@@ -11,18 +11,15 @@
 
 ## 📈 GitHub Stats
 
-<p align="center">
-<picture>
+<p align="center"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=zxfccmm4&amp;theme=github_dark" />
   <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=zxfccmm4&amp;theme=github" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=zxfccmm4&amp;theme=github" width="49%" alt="GitHub Stats" />
-</picture>
-<picture>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=zxfccmm4&amp;theme=github" width="320" alt="GitHub Stats" />
+</picture>&nbsp;&nbsp;&nbsp;<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=zxfccmm4&amp;theme=github_dark" />
   <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=zxfccmm4&amp;theme=github" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=zxfccmm4&amp;theme=github" width="49%" alt="Top Languages" />
-</picture>
-</p>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=zxfccmm4&amp;theme=github" width="320" alt="Top Languages" />
+</picture></p>
 
 ## 🚀 Top Projects
 
